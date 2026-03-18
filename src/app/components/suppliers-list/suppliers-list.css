@@ -1,0 +1,49 @@
+.page-wrapper {
+  width: min(950px, 92%);
+  margin: 32px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 2px solid #111;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+th {
+  background: #111;
+  color: #fff;
+}
+
+tr:hover {
+  background: #f3f3f3;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #333;
+}
